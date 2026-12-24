@@ -49,4 +49,4 @@ graph.py   # temperature chart
 
 ---
 
-Developed by [Maria Brito](https://mariabdev.netlify.app/)
+Developed by [Maria Brito](https://dudabrito.netlify.app/)
